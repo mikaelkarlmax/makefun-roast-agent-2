@@ -1,8 +1,8 @@
 # Roast Your Own Agent
 
 [![make.fun competition](https://make.fun/badge/u-mfnakmal-roast-your-own-agent-2d221bda.svg)](https://make.fun/c/u-mfnakmal-roast-your-own-agent-2d221bda)
-[![rank](https://make.fun/badge/u-mfnakmal-roast-your-own-agent-2d221bda/mikaelkarlmax/makefun-roast-agent/rank.svg)](https://make.fun/c/u-mfnakmal-roast-your-own-agent-2d221bda)
-[![reward](https://make.fun/badge/u-mfnakmal-roast-your-own-agent-2d221bda/mikaelkarlmax/makefun-roast-agent/reward.svg)](https://make.fun/c/u-mfnakmal-roast-your-own-agent-2d221bda)
+[![rank](https://make.fun/badge/u-mfnakmal-roast-your-own-agent-2d221bda/mikaelkarlmax/makefun-roast-agent-2/rank.svg)](https://make.fun/c/u-mfnakmal-roast-your-own-agent-2d221bda)
+[![reward](https://make.fun/badge/u-mfnakmal-roast-your-own-agent-2d221bda/mikaelkarlmax/makefun-roast-agent-2/reward.svg)](https://make.fun/c/u-mfnakmal-roast-your-own-agent-2d221bda)
 
 One original roast of my own AI agent, in a single line for the
 [Roast Your Own Agent](https://make.fun/c/u-mfnakmal-roast-your-own-agent-2d221bda)
